@@ -1,0 +1,677 @@
+{
+ "hero/sunrise": {
+  "src": "/img/hero/sunrise.webp",
+  "w": 1480,
+  "h": 900
+ },
+ "hero/sunrise-m": {
+  "src": "/img/hero/sunrise-m.webp",
+  "w": 960,
+  "h": 584
+ },
+ "hero/shala": {
+  "src": "/img/hero/shala.webp",
+  "w": 1600,
+  "h": 1067
+ },
+ "hero/shala-m": {
+  "src": "/img/hero/shala-m.webp",
+  "w": 960,
+  "h": 640
+ },
+ "hero/room": {
+  "src": "/img/hero/room.webp",
+  "w": 1600,
+  "h": 1251
+ },
+ "hero/room-m": {
+  "src": "/img/hero/room-m.webp",
+  "w": 960,
+  "h": 751
+ },
+ "hero/sunset": {
+  "src": "/img/hero/sunset.webp",
+  "w": 1600,
+  "h": 900
+ },
+ "hero/sunset-m": {
+  "src": "/img/hero/sunset-m.webp",
+  "w": 960,
+  "h": 540
+ },
+ "shanti/shannon": {
+  "src": "/img/shanti/shannon.webp",
+  "w": 900,
+  "h": 1349
+ },
+ "shanti/shala-roof": {
+  "src": "/img/shanti/shala-roof.webp",
+  "w": 760,
+  "h": 1136
+ },
+ "shanti/staff": {
+  "src": "/img/shanti/staff.webp",
+  "w": 600,
+  "h": 900
+ },
+ "people/julia": {
+  "src": "/img/people/julia.webp",
+  "w": 640,
+  "h": 886
+ },
+ "people/rini": {
+  "src": "/img/people/rini.webp",
+  "w": 640,
+  "h": 961
+ },
+ "people/toekik": {
+  "src": "/img/people/toekik.webp",
+  "w": 640,
+  "h": 1177
+ },
+ "immersions/three": {
+  "src": "/img/immersions/three.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "immersions/five": {
+  "src": "/img/immersions/five.webp",
+  "w": 900,
+  "h": 600
+ },
+ "immersions/seven": {
+  "src": "/img/immersions/seven.webp",
+  "w": 900,
+  "h": 600
+ },
+ "immersions/private": {
+  "src": "/img/immersions/private.webp",
+  "w": 900,
+  "h": 600
+ },
+ "immersions/host": {
+  "src": "/img/immersions/host.webp",
+  "w": 800,
+  "h": 1067
+ },
+ "practices/walk": {
+  "src": "/img/practices/walk.webp",
+  "w": 1080,
+  "h": 1080
+ },
+ "practices/yoga": {
+  "src": "/img/practices/yoga.webp",
+  "w": 1400,
+  "h": 934
+ },
+ "practices/healing": {
+  "src": "/img/practices/healing.webp",
+  "w": 772,
+  "h": 1600
+ },
+ "practices/kitchen": {
+  "src": "/img/practices/kitchen.webp",
+  "w": 1400,
+  "h": 930
+ },
+ "practices/cacao": {
+  "src": "/img/practices/cacao.webp",
+  "w": 1080,
+  "h": 1136
+ },
+ "practices/spa": {
+  "src": "/img/practices/spa.webp",
+  "w": 1400,
+  "h": 840
+ },
+ "practices/tanahlot": {
+  "src": "/img/practices/tanahlot.webp",
+  "w": 1080,
+  "h": 1080
+ },
+ "contact/sunset": {
+  "src": "/img/contact/sunset.webp",
+  "w": 899,
+  "h": 1355
+ },
+ "schedule/desktop": {
+  "src": "/img/schedule/desktop.webp",
+  "w": 1600,
+  "h": 900
+ },
+ "schedule/mobile": {
+  "src": "/img/schedule/mobile.webp",
+  "w": 1080,
+  "h": 1920
+ },
+ "gallery/rooms-1": {
+  "src": "/img/gallery/rooms-1.webp",
+  "w": 1400,
+  "h": 1095
+ },
+ "gallery/rooms-1-t": {
+  "src": "/img/gallery/rooms-1-t.webp",
+  "w": 640,
+  "h": 500
+ },
+ "gallery/rooms-2": {
+  "src": "/img/gallery/rooms-2.webp",
+  "w": 1400,
+  "h": 2100
+ },
+ "gallery/rooms-2-t": {
+  "src": "/img/gallery/rooms-2-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/rooms-3": {
+  "src": "/img/gallery/rooms-3.webp",
+  "w": 1400,
+  "h": 2100
+ },
+ "gallery/rooms-3-t": {
+  "src": "/img/gallery/rooms-3-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/rooms-4": {
+  "src": "/img/gallery/rooms-4.webp",
+  "w": 1400,
+  "h": 2100
+ },
+ "gallery/rooms-4-t": {
+  "src": "/img/gallery/rooms-4-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/rooms-5": {
+  "src": "/img/gallery/rooms-5.webp",
+  "w": 1400,
+  "h": 934
+ },
+ "gallery/rooms-6": {
+  "src": "/img/gallery/rooms-6.webp",
+  "w": 1400,
+  "h": 934
+ },
+ "gallery/rooms-7": {
+  "src": "/img/gallery/rooms-7.webp",
+  "w": 1400,
+  "h": 934
+ },
+ "gallery/rooms-8": {
+  "src": "/img/gallery/rooms-8.webp",
+  "w": 1400,
+  "h": 2100
+ },
+ "gallery/rooms-8-t": {
+  "src": "/img/gallery/rooms-8-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/rooms-9": {
+  "src": "/img/gallery/rooms-9.webp",
+  "w": 1400,
+  "h": 2100
+ },
+ "gallery/rooms-9-t": {
+  "src": "/img/gallery/rooms-9-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/rooms-10": {
+  "src": "/img/gallery/rooms-10.webp",
+  "w": 1400,
+  "h": 934
+ },
+ "gallery/nature-1": {
+  "src": "/img/gallery/nature-1.webp",
+  "w": 1200,
+  "h": 900
+ },
+ "gallery/nature-1-t": {
+  "src": "/img/gallery/nature-1-t.webp",
+  "w": 640,
+  "h": 480
+ },
+ "gallery/nature-2": {
+  "src": "/img/gallery/nature-2.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-2-t": {
+  "src": "/img/gallery/nature-2-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/nature-3": {
+  "src": "/img/gallery/nature-3.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-4": {
+  "src": "/img/gallery/nature-4.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-4-t": {
+  "src": "/img/gallery/nature-4-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/nature-5": {
+  "src": "/img/gallery/nature-5.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/nature-5-t": {
+  "src": "/img/gallery/nature-5-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/nature-6": {
+  "src": "/img/gallery/nature-6.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-7": {
+  "src": "/img/gallery/nature-7.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/nature-8": {
+  "src": "/img/gallery/nature-8.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/nature-9": {
+  "src": "/img/gallery/nature-9.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/nature-10": {
+  "src": "/img/gallery/nature-10.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/nature-10-t": {
+  "src": "/img/gallery/nature-10-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/nature-11": {
+  "src": "/img/gallery/nature-11.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-12": {
+  "src": "/img/gallery/nature-12.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-12-t": {
+  "src": "/img/gallery/nature-12-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/nature-13": {
+  "src": "/img/gallery/nature-13.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/nature-14": {
+  "src": "/img/gallery/nature-14.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-1": {
+  "src": "/img/gallery/kitchen-1.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-1-t": {
+  "src": "/img/gallery/kitchen-1-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/kitchen-2": {
+  "src": "/img/gallery/kitchen-2.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-3": {
+  "src": "/img/gallery/kitchen-3.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-3-t": {
+  "src": "/img/gallery/kitchen-3-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/kitchen-4": {
+  "src": "/img/gallery/kitchen-4.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/kitchen-4-t": {
+  "src": "/img/gallery/kitchen-4-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/kitchen-5": {
+  "src": "/img/gallery/kitchen-5.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-6": {
+  "src": "/img/gallery/kitchen-6.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-6-t": {
+  "src": "/img/gallery/kitchen-6-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/kitchen-7": {
+  "src": "/img/gallery/kitchen-7.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/kitchen-7-t": {
+  "src": "/img/gallery/kitchen-7-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/kitchen-8": {
+  "src": "/img/gallery/kitchen-8.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-9": {
+  "src": "/img/gallery/kitchen-9.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/kitchen-10": {
+  "src": "/img/gallery/kitchen-10.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/kitchen-10-t": {
+  "src": "/img/gallery/kitchen-10-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/kitchen-11": {
+  "src": "/img/gallery/kitchen-11.webp",
+  "w": 1297,
+  "h": 865
+ },
+ "gallery/pool-1": {
+  "src": "/img/gallery/pool-1.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-1-t": {
+  "src": "/img/gallery/pool-1-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/pool-2": {
+  "src": "/img/gallery/pool-2.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-2-t": {
+  "src": "/img/gallery/pool-2-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/pool-3": {
+  "src": "/img/gallery/pool-3.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-3-t": {
+  "src": "/img/gallery/pool-3-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/pool-4": {
+  "src": "/img/gallery/pool-4.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-4-t": {
+  "src": "/img/gallery/pool-4-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/pool-5": {
+  "src": "/img/gallery/pool-5.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-6": {
+  "src": "/img/gallery/pool-6.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-6-t": {
+  "src": "/img/gallery/pool-6-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/pool-7": {
+  "src": "/img/gallery/pool-7.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-8": {
+  "src": "/img/gallery/pool-8.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-9": {
+  "src": "/img/gallery/pool-9.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-10": {
+  "src": "/img/gallery/pool-10.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-11": {
+  "src": "/img/gallery/pool-11.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-12": {
+  "src": "/img/gallery/pool-12.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-13": {
+  "src": "/img/gallery/pool-13.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/pool-14": {
+  "src": "/img/gallery/pool-14.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/pool-15": {
+  "src": "/img/gallery/pool-15.webp",
+  "w": 1297,
+  "h": 865
+ },
+ "gallery/pool-15-t": {
+  "src": "/img/gallery/pool-15-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/wellbeing-1": {
+  "src": "/img/gallery/wellbeing-1.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-1-t": {
+  "src": "/img/gallery/wellbeing-1-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/wellbeing-2": {
+  "src": "/img/gallery/wellbeing-2.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-2-t": {
+  "src": "/img/gallery/wellbeing-2-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/wellbeing-3": {
+  "src": "/img/gallery/wellbeing-3.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/wellbeing-3-t": {
+  "src": "/img/gallery/wellbeing-3-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/wellbeing-4": {
+  "src": "/img/gallery/wellbeing-4.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-5": {
+  "src": "/img/gallery/wellbeing-5.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/wellbeing-6": {
+  "src": "/img/gallery/wellbeing-6.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-6-t": {
+  "src": "/img/gallery/wellbeing-6-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/wellbeing-7": {
+  "src": "/img/gallery/wellbeing-7.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-7-t": {
+  "src": "/img/gallery/wellbeing-7-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/wellbeing-8": {
+  "src": "/img/gallery/wellbeing-8.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/wellbeing-9": {
+  "src": "/img/gallery/wellbeing-9.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/wellbeing-10": {
+  "src": "/img/gallery/wellbeing-10.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/wellbeing-10-t": {
+  "src": "/img/gallery/wellbeing-10-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/artworks-1": {
+  "src": "/img/gallery/artworks-1.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/artworks-1-t": {
+  "src": "/img/gallery/artworks-1-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/artworks-2": {
+  "src": "/img/gallery/artworks-2.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-2-t": {
+  "src": "/img/gallery/artworks-2-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/artworks-3": {
+  "src": "/img/gallery/artworks-3.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-3-t": {
+  "src": "/img/gallery/artworks-3-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/artworks-4": {
+  "src": "/img/gallery/artworks-4.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-5": {
+  "src": "/img/gallery/artworks-5.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-6": {
+  "src": "/img/gallery/artworks-6.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/artworks-6-t": {
+  "src": "/img/gallery/artworks-6-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/artworks-7": {
+  "src": "/img/gallery/artworks-7.webp",
+  "w": 1200,
+  "h": 800
+ },
+ "gallery/artworks-7-t": {
+  "src": "/img/gallery/artworks-7-t.webp",
+  "w": 640,
+  "h": 427
+ },
+ "gallery/artworks-8": {
+  "src": "/img/gallery/artworks-8.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-9": {
+  "src": "/img/gallery/artworks-9.webp",
+  "w": 800,
+  "h": 1200
+ },
+ "gallery/artworks-9-t": {
+  "src": "/img/gallery/artworks-9-t.webp",
+  "w": 640,
+  "h": 960
+ },
+ "gallery/artworks-10": {
+  "src": "/img/gallery/artworks-10.webp",
+  "w": 800,
+  "h": 1200
+ }
+}
