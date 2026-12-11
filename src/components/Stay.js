@@ -61,14 +61,14 @@ export default function Stay() {
     <section id="stay" className="screen stay" ref={root} aria-labelledby="stay-title">
       <div className="stay-grid">
         <div className="stay-panel">
-          <h2 id="stay-title" className="h2" data-reveal>accommodation</h2>
+          <h2 id="stay-title" className="h2" data-reveal>Accommodation</h2>
           <div className="copy-stack">
             <div className={`stay-main${more ? ' is-off' : ''}`} inert={more}>
               <p className="lead">{stay.lead}</p>
               <ul className="chips">
                 {stay.chips.map((c) => <li key={c}>{c}</li>)}
               </ul>
-              <button type="button" className="text-btn" onClick={() => toggleMore(true)} aria-expanded={more}>all features &amp; services</button>
+              <button type="button" className="text-btn" onClick={() => toggleMore(true)} aria-expanded={more}>All features &amp; services</button>
               <div className="arch stay-photo">
                 <img src={img('gallery/rooms-9-t').src} alt="The open-air tropical rain shower in a Shanti room" loading="lazy" decoding="async" />
               </div>
@@ -82,10 +82,10 @@ export default function Stay() {
                   </div>
                 ))}
               </div>
-              <button type="button" className="text-btn" onClick={() => toggleMore(false)} aria-expanded={more}>back to the rooms</button>
+              <button type="button" className="text-btn" onClick={() => toggleMore(false)} aria-expanded={more}>Back to the rooms</button>
             </div>
           </div>
-          <a className="btn btn-clay" href="#contact" data-topic="Stay">book your stay</a>
+          <a className="btn btn-clay" href="#contact" data-topic="Stay">Book your stay</a>
         </div>
 
         <div className="gallery">

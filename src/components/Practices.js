@@ -94,7 +94,7 @@ export default function Practices() {
                         {p.prices.map(([m, v]) => <div key={m}><dt>{m}</dt><dd>{v}</dd></div>)}
                       </dl>
                     )}
-                    <a className="text-btn" href="#contact" data-topic={p.topic} tabIndex={active === i ? 0 : -1}>enquire</a>
+                    <a className="text-btn" href="#contact" data-topic={p.topic} tabIndex={active === i ? 0 : -1}>Enquire</a>
                   </div>
                 </div>
               </li>

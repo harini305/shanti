@@ -149,8 +149,8 @@ export default function Hero() {
         </h1>
         <p className="hero-sub">{hero.line}</p>
         <div className="hero-ctas">
-          <a className="btn btn-clay" href="#immersions">explore immersions</a>
-          <a className="btn btn-ghost" href="#contact" data-topic="Stay">book your stay</a>
+          <a className="btn btn-clay" href="#immersions">Explore immersions</a>
+          <a className="btn btn-ghost" href="#contact" data-topic="Stay">Book your stay</a>
         </div>
       </div>
 

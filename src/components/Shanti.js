@@ -67,11 +67,11 @@ export default function Shanti() {
                 <footer>{shanti.founder}</footer>
               </blockquote>
               <p className="muted">{shanti.community}</p>
-              <button type="button" className="text-btn" onClick={() => toggle(true)} aria-expanded={story}>read Shannon’s story</button>
+              <button type="button" className="text-btn" onClick={() => toggle(true)} aria-expanded={story}>Read Shannon’s story</button>
             </div>
             <div className={`copy-story${story ? "" : " is-off"}`} inert={!story}>
               {shanti.story.map((s) => <p key={s}>{s}</p>)}
-              <button type="button" className="text-btn" onClick={() => toggle(false)} aria-expanded={story}>close the story</button>
+              <button type="button" className="text-btn" onClick={() => toggle(false)} aria-expanded={story}>Close the story</button>
             </div>
           </div>
 
@@ -93,7 +93,7 @@ export default function Shanti() {
                     <>
                       <strong className="person-name">{p.name}</strong>
                       <p>{p.bio}</p>
-                      <a href="#contact" data-topic={p.topic} className="text-btn">practise with {p.name}</a>
+                      <a href="#contact" data-topic={p.topic} className="text-btn">Practise with {p.name}</a>
                     </>
                   }
                 />

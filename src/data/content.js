@@ -22,11 +22,11 @@ export const brand = {
 };
 
 export const nav = [
-  { id: 'shanti', label: 'shanti' },
-  { id: 'immersions', label: 'immersions' },
-  { id: 'practices', label: 'practices' },
-  { id: 'stay', label: 'stay' },
-  { id: 'plan', label: 'plan your visit' },
+  { id: 'shanti', label: 'Shanti' },
+  { id: 'immersions', label: 'Immersions' },
+  { id: 'practices', label: 'Practices' },
+  { id: 'stay', label: 'Stay' },
+  { id: 'plan', label: 'Plan your visit' },
 ];
 
 export const topics = [
@@ -46,19 +46,19 @@ export const topics = [
 ];
 
 export const hero = {
-  title: ['sunrise', 'shanti', 'sunset'],
+  title: ['Sunrise', 'Shanti', 'Sunset'],
   line: 'Where your personal transformation begins on the day that feels right for you.',
   slides: [
-    { key: 'sunrise', label: 'sunrise', image: 'hero/sunrise', alt: 'Sunrise over the rice fields seen from Sunshine Kitchen at Shanti' },
-    { key: 'shala', label: 'yoga shala', image: 'hero/shala', alt: 'The bamboo-roofed Yoga Shala with a flower mandala and rice-field views' },
-    { key: 'room', label: 'rooms', image: 'hero/room', alt: 'A Shanti room with arched wall niches and a king-sized bed' },
-    { key: 'sunset', label: 'sunset', image: 'hero/sunset', alt: 'Sunset over the fields around Shanti' },
+    { key: 'sunrise', label: 'Sunrise', image: 'hero/sunrise', alt: 'Sunrise over the rice fields seen from Sunshine Kitchen at Shanti' },
+    { key: 'shala', label: 'Yoga Shala', image: 'hero/shala', alt: 'The bamboo-roofed Yoga Shala with a flower mandala and rice-field views' },
+    { key: 'room', label: 'Rooms', image: 'hero/room', alt: 'A Shanti room with arched wall niches and a king-sized bed' },
+    { key: 'sunset', label: 'Sunset', image: 'hero/sunset', alt: 'Sunset over the fields around Shanti' },
   ],
   facts: ['3, 5 & 7 day immersions', 'Begin on any day', 'Five rooms, adults only', '850 m to Yeh Gangga Beach'],
 };
 
 export const shanti = {
-  title: ['a story of transformation and ', 'courage'],
+  title: ['A story of transformation and ', 'courage'],
   intro:
     'A unique haven in Bali where you can truly immerse yourself in tranquillity, self-discovery and growth. Unlike traditional retreats that limit your experience to fixed dates, Shanti allows you to begin whenever you are ready.',
   quote: 'I sold everything I owned and prepared to move to Bali without a clear plan, trusting my intuition to guide me.',
@@ -72,9 +72,9 @@ export const shanti = {
   community:
     'From the very beginning we’ve been committed to empowering the local community by inviting talented villagers to join our team and share their unique gifts with our guests.',
   people: [
-    { name: 'Julia', role: 'slow flow & restorative', image: 'people/julia', bio: 'Her Slow Flow, Meditation, and Restorative Yoga practices offer a quiet rhythm where breath, awareness, and movement merge into presence.', topic: 'Yoga schedule' },
-    { name: 'Rini', role: 'vinyasa flow', image: 'people/rini', bio: 'Rini combines alignment, breathwork, and mindfulness to create a safe space for people of all levels to explore their practice.', topic: 'Yoga schedule' },
-    { name: 'Toekik', role: 'healing flow', image: 'people/toekik', bio: 'Our in-house Balinese healer shows you how to discover deeper layers of your soul through the 7 elements of Bali energies, palm reading & cleansing.', topic: 'Healing Flow with Toekik' },
+    { name: 'Julia', role: 'Slow flow & restorative', image: 'people/julia', bio: 'Her Slow Flow, Meditation, and Restorative Yoga practices offer a quiet rhythm where breath, awareness, and movement merge into presence.', topic: 'Yoga schedule' },
+    { name: 'Rini', role: 'Vinyasa flow', image: 'people/rini', bio: 'Rini combines alignment, breathwork, and mindfulness to create a safe space for people of all levels to explore their practice.', topic: 'Yoga schedule' },
+    { name: 'Toekik', role: 'Healing flow', image: 'people/toekik', bio: 'Our in-house Balinese healer shows you how to discover deeper layers of your soul through the 7 elements of Bali energies, palm reading & cleansing.', topic: 'Healing Flow with Toekik' },
   ],
 };
 
@@ -92,75 +92,75 @@ export const immersions = {
   ],
   note: 'Breakfast and lunch are served by Sunshine Kitchen, with 20% off all other orders during your stay.',
   packages: [
-    { key: 'three', name: 'immersion 1', days: '3 days', nights: '2 nights', single: '13', double: '18', image: 'immersions/three', topic: 'Immersion 1 – 3 days', alt: 'Toekik guiding a cleansing ceremony with a guest' },
-    { key: 'five', name: 'immersion 2', days: '5 days', image: 'immersions/five', topic: 'Immersion 2 – 5 days', single: '20', double: '28', alt: 'Bolsters and a flower mandala laid out in the Yoga Shala' },
-    { key: 'seven', name: 'immersion 3', days: '7 days', image: 'immersions/seven', topic: 'Immersion 3 – 7 days', single: '26', double: '37', alt: 'A group practising yoga in the open-air shala' },
+    { key: 'three', name: 'Immersion 1', days: '3 days', nights: '2 nights', single: '13', double: '18', image: 'immersions/three', topic: 'Immersion 1 – 3 days', alt: 'Toekik guiding a cleansing ceremony with a guest' },
+    { key: 'five', name: 'Immersion 2', days: '5 days', image: 'immersions/five', topic: 'Immersion 2 – 5 days', single: '20', double: '28', alt: 'Bolsters and a flower mandala laid out in the Yoga Shala' },
+    { key: 'seven', name: 'Immersion 3', days: '7 days', image: 'immersions/seven', topic: 'Immersion 3 – 7 days', single: '26', double: '37', alt: 'A group practising yoga in the open-air shala' },
   ],
   extras: [
     {
       key: 'private',
-      title: 'private immersion',
+      title: 'Private immersion',
       image: 'immersions/private',
       alt: 'A guest seated in meditation in the shala overlooking the fields',
       text: 'Reserve the entire space at Shanti for your very own private Immersion, meticulously tailored to meet your group’s needs and healing journey.',
-      cta: 'contact us',
+      cta: 'Contact us',
       topic: 'Private Immersion',
     },
     {
       key: 'host',
-      title: 'host your own retreat',
+      title: 'Host your own retreat',
       image: 'immersions/host',
       alt: 'The bamboo yoga shala at Shanti, ready for a group retreat',
       text: 'Up to 10 guests across five serene rooms, a dedicated yoga or movement space, nourishing daily meals and full staff support. Priced per day.',
-      cta: 'enquire about hosting',
+      cta: 'Enquire about hosting',
       topic: 'Host your own retreat',
     },
   ],
 };
 
 export const practices = {
-  title: ['a day at ', 'shanti'],
+  title: ['A day at ', 'Shanti'],
   line: 'From a super-charged sunrise to an aurora sunset over Mount Batukaru, every practice follows the light of the day.',
   items: [
     {
-      key: 'walk', time: 'sunrise', t: 0.06, title: 'guided nature morning walk', image: 'practices/walk',
+      key: 'walk', time: 'Sunrise', t: 0.06, title: 'Guided nature morning walk', image: 'practices/walk',
       alt: 'Guests walking a path through the jungle at Yeh Gangga',
       detail: 'Wander through lush greenery and along the black-sand shore of Yeh Gangga as the first light of dawn illuminates the landscape.',
       topic: 'Guest activities',
     },
     {
-      key: 'yoga', time: 'morning', t: 0.24, title: 'yoga & meditation', image: 'practices/yoga',
+      key: 'yoga', time: 'Morning', t: 0.24, title: 'Yoga & meditation', image: 'practices/yoga',
       alt: 'The Yoga Shala under its bamboo roof with views of the rice fields',
       detail: 'Under a bamboo roof with views of the ocean, rice fields and Batukaru mountain. Hatha with Nathalie on Monday at 9:30 am, slow flow with Julia, vinyasa with Rini.',
       topic: 'Yoga schedule',
     },
     {
-      key: 'healing', time: 'late morning', t: 0.38, title: 'healing flow with toekik', image: 'practices/healing',
+      key: 'healing', time: 'Late morning', t: 0.38, title: 'Healing flow with Toekik', image: 'practices/healing',
       alt: 'Healer Toekik standing in a beam of light',
       detail: 'A master practitioner of traditional Balinese healing arts: energy protection, palm reading and cleansing.',
       topic: 'Healing Flow with Toekik',
     },
     {
-      key: 'kitchen', time: 'midday', t: 0.5, title: 'sunshine kitchen', image: 'practices/kitchen',
+      key: 'kitchen', time: 'Midday', t: 0.5, title: 'Sunshine Kitchen', image: 'practices/kitchen',
       alt: 'Colourful smoothie bowls from Sunshine Kitchen',
       detail: 'Plant-based, locally sourced, high vibrational food in an open-air bamboo restaurant. Open daily 7:00 am – 9:00 pm.',
       topic: 'General question',
     },
     {
-      key: 'cacao', time: 'afternoon', t: 0.63, title: 'cacao ceremony', image: 'practices/cacao',
+      key: 'cacao', time: 'Afternoon', t: 0.63, title: 'Cacao ceremony', image: 'practices/cacao',
       alt: 'Hands holding a cup of ceremonial cacao',
       detail: 'Deepen your connection with yourself and others through sacred elixirs, together in the shala.',
       topic: 'General question',
     },
     {
-      key: 'spa', time: 'afternoon', t: 0.76, title: 'shala spa', image: 'practices/spa',
+      key: 'spa', time: 'Afternoon', t: 0.76, title: 'Shala Spa', image: 'practices/spa',
       alt: 'The Shala Spa massage room open to the rice fields',
       detail: 'Traditional Balinese massage, every day 9 AM – 8 PM, booked one day in advance.',
       prices: [['60 min', 'IDR 300.000'], ['90 min', 'IDR 400.000'], ['120 min', 'IDR 650.000']],
       topic: 'Shala Spa – 60 minutes',
     },
     {
-      key: 'tanahlot', time: 'sunset', t: 0.94, title: 'tanah lot temple excursion', image: 'practices/tanahlot',
+      key: 'tanahlot', time: 'Sunset', t: 0.94, title: 'Tanah Lot temple excursion', image: 'practices/tanahlot',
       alt: 'Tanah Lot temple on its rock surrounded by waves',
       detail: 'Marvel at the temple’s silhouette against the setting sun and experience a traditional Balinese Kecak dance performance.',
       topic: 'Guest activities',
@@ -172,18 +172,18 @@ export const stay = {
   lead: 'Peaceful, airy rooms with a king-sized bed that can be separated into two twins, and a personal open-air rain shower looking onto the garden.',
   chips: ['Pool suite access', 'King or Hollywood twin', 'Open-air tropical shower', 'Air conditioning', 'Bathrobes & slippers', 'Kettle & coffee press', 'Fast Wi-Fi', 'Daily housekeeping'],
   lists: [
-    { title: 'suite features', items: ['Pool Suite Access', '1 King Size Bed / Hollywood Twin', 'Ensuite Bathroom', 'Separate Tropical Standing Shower', 'Water Heater', 'Dressing Table', 'Wardrobe', 'Air Conditioning', 'Sofa Fusion'] },
-    { title: 'suite amenities', items: ['Safety Deposit Box', 'Toiletries', 'Towels', 'Bathrobes', 'Slippers', 'Hairdryer', 'Electric Kettle', 'Complimentary Bottled Water'] },
-    { title: 'services', items: ['Guest Services Agent', '24-Hour Staff on Duty', 'Daily Housekeeping', 'Laundry & Dry Cleaning', 'In-Room Dining', 'Airport Transfers', 'Excursions'] },
-    { title: 'facilities', items: ['Lobby', 'Restaurant', 'Bar', 'Yoga Shala', 'Spa', 'Free Wi-Fi', 'Parking Space', 'Suites Pool', 'Public Pool'] },
+    { title: 'Suite features', items: ['Pool Suite Access', '1 King Size Bed / Hollywood Twin', 'Ensuite Bathroom', 'Separate Tropical Standing Shower', 'Water Heater', 'Dressing Table', 'Wardrobe', 'Air Conditioning', 'Sofa Fusion'] },
+    { title: 'Suite amenities', items: ['Safety Deposit Box', 'Toiletries', 'Towels', 'Bathrobes', 'Slippers', 'Hairdryer', 'Electric Kettle', 'Complimentary Bottled Water'] },
+    { title: 'Services', items: ['Guest Services Agent', '24-Hour Staff on Duty', 'Daily Housekeeping', 'Laundry & Dry Cleaning', 'In-Room Dining', 'Airport Transfers', 'Excursions'] },
+    { title: 'Facilities', items: ['Lobby', 'Restaurant', 'Bar', 'Yoga Shala', 'Spa', 'Free Wi-Fi', 'Parking Space', 'Suites Pool', 'Public Pool'] },
   ],
   gallery: [
-    { key: 'rooms', label: 'rooms', count: 10, order: [1, 2, 4, 3, 8, 9] },
-    { key: 'nature', label: 'nature around shanti', count: 14, order: [2, 1, 5, 4, 10, 12] },
-    { key: 'kitchen', label: 'sunshine kitchen', count: 11, order: [1, 3, 4, 10, 6, 7] },
-    { key: 'pool', label: 'pool access suite', count: 15, order: [1, 2, 4, 6, 3, 15] },
-    { key: 'wellbeing', label: 'wellbeing', count: 10, order: [6, 1, 3, 10, 2, 7] },
-    { key: 'artworks', label: 'artworks, lobby & associates', count: 10, order: [1, 2, 3, 9, 7, 6] },
+    { key: 'rooms', label: 'Rooms', count: 10, order: [1, 2, 4, 3, 8, 9] },
+    { key: 'nature', label: 'Nature around Shanti', count: 14, order: [2, 1, 5, 4, 10, 12] },
+    { key: 'kitchen', label: 'Sunshine Kitchen', count: 11, order: [1, 3, 4, 10, 6, 7] },
+    { key: 'pool', label: 'Pool access suite', count: 15, order: [1, 2, 4, 6, 3, 15] },
+    { key: 'wellbeing', label: 'Wellbeing', count: 10, order: [6, 1, 3, 10, 2, 7] },
+    { key: 'artworks', label: 'Artworks, lobby & associates', count: 10, order: [1, 2, 3, 9, 7, 6] },
   ],
 };
 
@@ -203,7 +203,7 @@ export const plan = {
   ],
   faq: [
     {
-      key: 'stay', label: 'your stay', items: [
+      key: 'stay', label: 'Your stay', items: [
         ['What time is check-in and check-out?', 'Check-in is from 2 pm until 11 pm and check-out is at 11 am. But don’t worry! You can still enjoy your lunch or take part in practices in our Yoga Shala with an extra charge.'],
         ['What are the facilities in the rooms?', 'We provide a minifridge, AC, coffee & tea, unlimited purified water, sleek robes, toiletries, hair dryer & iron available upon request, fluffy towels & cozy bedding.'],
         ['Is there a TV in the room?', 'We don’t have any TV in the rooms as we encourage pure presence and connection. We have fast wifi available to be accessed from everywhere in the property.'],
@@ -212,7 +212,7 @@ export const plan = {
       ],
     },
     {
-      key: 'immersions', label: 'immersions', items: [
+      key: 'immersions', label: 'Immersions', items: [
         ['Are the retreats available only for 3, 5 and 7 days?', 'You can also extend your stay based on availability, or book how many nights you want and build your own retreat package from the a la carte book with all of our immersion practices.'],
         ['Is the food included in the price?', 'Breakfast and lunch are included in our immersion packages. Dinner is not included, but you get 20% off any orders at Sunshine Kitchen.'],
         ['Do I have to attend all the practices?', 'No, you can choose to show up in your time and space, because we want you to honour yourself. Practices you skip are not refunded.'],
@@ -220,7 +220,7 @@ export const plan = {
       ],
     },
     {
-      key: 'getting', label: 'getting here', items: [
+      key: 'getting', label: 'Getting here', items: [
         ['Do you provide any pick ups?', 'We offer convenient pickups from anywhere you arrive, whether it’s the airport or another hotel, for a nominal fee. Drivers can take you to your next destination for an additional charge.'],
         ['How close is Shanti to the airport?', 'Around 70 minutes by car (30 km), depending on the traffic and the hours you arrive.'],
         ['Is Shanti close to the ocean?', 'Yes, Yeh Gangga Beach is 850 m away, about 3 minutes. There are also bikes available to rent.'],
@@ -228,7 +228,7 @@ export const plan = {
       ],
     },
     {
-      key: 'policies', label: 'policies', items: [
+      key: 'policies', label: 'Policies', items: [
         ['Do you have any refund policies?', 'Upon booking, we require a 40% non refundable deposit. You are allowed to change the date 1 time only, subject to availability. Please email info@shantiboutiqueretreat.com for any changes.'],
         ['Is Shanti adults only?', 'Yes. All guests must be 18 years or older and identification may be required at check-in. Quiet hours are 10 PM to 8 AM, and only registered guests are allowed on the premises.'],
         ['Do you allow pets?', 'We do love the community animals walking around the property, but unfortunately we do not allow personal pets.'],
@@ -239,7 +239,7 @@ export const plan = {
 };
 
 export const contact = {
-  title: ['let’s ', 'connect'],
+  title: ['Let’s ', 'connect'],
   lead: 'We’re here to guide you on your path to inner peace. Share your inquiries, special requests, or simply say hello.',
   note: 'Immersions start on any day you choose. A 40% non-refundable deposit secures your booking.',
 };

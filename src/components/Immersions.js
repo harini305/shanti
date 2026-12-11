@@ -34,17 +34,17 @@ export default function Immersions() {
       <div className="imm-grid">
         <div className="imm-intro">
           <div className="imm-head">
-            <h2 id="imm-title" className="h2" data-reveal>immersions</h2>
+            <h2 id="imm-title" className="h2" data-reveal>Immersions</h2>
             <p className="lead">{immersions.intro}</p>
           </div>
 
           <div className="seg" role="group" aria-label="Show prices for">
-            <button type="button" aria-pressed={occ === 'single'} onClick={() => switchOcc('single')}>per person</button>
-            <button type="button" aria-pressed={occ === 'double'} onClick={() => switchOcc('double')}>double occupancy</button>
+            <button type="button" aria-pressed={occ === 'single'} onClick={() => switchOcc('single')}>Per person</button>
+            <button type="button" aria-pressed={occ === 'double'} onClick={() => switchOcc('double')}>Double occupancy</button>
           </div>
 
           <div>
-            <h3 className="mini-title">every immersion includes</h3>
+            <h3 className="mini-title">Every immersion includes</h3>
             <ul className="checks">
               {immersions.included.map((i) => <li key={i}>{i}</li>)}
             </ul>
@@ -52,8 +52,8 @@ export default function Immersions() {
           <div className="imm-foot">
             <p className="small">{immersions.note}</p>
             <div className="imm-actions">
-              <a className="btn btn-clay" href="#contact" data-topic="Immersion 1 – 3 days">plan my immersion</a>
-              <button type="button" className="text-btn" onClick={() => setShowSchedule(true)}>see the weekly schedule</button>
+              <a className="btn btn-clay" href="#contact" data-topic="Immersion 1 – 3 days">Plan my immersion</a>
+              <button type="button" className="text-btn" onClick={() => setShowSchedule(true)}>See the weekly schedule</button>
             </div>
           </div>
         </div>
@@ -84,11 +84,11 @@ export default function Immersions() {
                       <span className="pkg-name">{p.name}</span>
                       <h3 className="h3">{p.days}{p.nights ? `, ${p.nights}` : ''}</h3>
                       <dl className="pkg-prices">
-                        <div><dt>per person</dt><dd>{p.single} million IDR</dd></div>
-                        <div><dt>double occupancy</dt><dd>{p.double} million IDR</dd></div>
+                        <div><dt>Per person</dt><dd>{p.single} million IDR</dd></div>
+                        <div><dt>Double occupancy</dt><dd>{p.double} million IDR</dd></div>
                       </dl>
                       <p className="small">Begins on any day you choose, with airport pick-up, daily practices, a Balinese massage and a cleansing ceremony with Toekik.</p>
-                      <a className="btn btn-clay" href="#contact" data-topic={p.topic}>enquire</a>
+                      <a className="btn btn-clay" href="#contact" data-topic={p.topic}>Enquire</a>
                     </>
                   }
                 />

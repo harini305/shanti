@@ -34,7 +34,7 @@ export default function Plan() {
     <section id="plan" className="screen plan" ref={root} aria-labelledby="plan-title">
       <div className="plan-grid">
         <div className="plan-panel">
-          <h2 id="plan-title" className="h2" data-reveal>plan your <span className="accent">visit</span></h2>
+          <h2 id="plan-title" className="h2" data-reveal>Plan your <span className="accent">visit</span></h2>
           <p className="lead">{plan.location}</p>
           <div className="copy-stack plan-stack">
             <div className={`plan-map${allDist ? ' is-off' : ''}`} inert={allDist}>
@@ -65,7 +65,7 @@ export default function Plan() {
             </div>
           </div>
           <button type="button" className="text-btn" aria-expanded={allDist} onClick={() => { setAllDist((v) => !v); fade(allDist ? '.plan-map' : '.dist-all tr'); }}>
-            {allDist ? 'back to the map' : 'all travel times'}
+            {allDist ? 'Back to the map' : 'All travel times'}
           </button>
         </div>
 
@@ -105,7 +105,7 @@ export default function Plan() {
           </div>
           <div className="faq-photo">
             <img src={img('gallery/nature-4').src} alt="The black-sand shore of Yeh Gangga Beach at dusk" loading="lazy" decoding="async" />
-            <a className="btn btn-linen" href="#contact" data-topic="General question">ask us anything</a>
+            <a className="btn btn-linen" href="#contact" data-topic="General question">Ask us anything</a>
           </div>
         </div>
       </div>

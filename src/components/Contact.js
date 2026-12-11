@@ -81,7 +81,7 @@ export default function Contact() {
               <h2 id="contact-title" className="h2">{contact.title[0]}<span className="accent">{contact.title[1]}</span></h2>
               <p className="lead">{contact.lead}</p>
               <ul className="contact-lines">
-                <li><Icon name="whatsapp" /><a href={brand.phoneHref}>{brand.phone}</a><span className="small">phone &amp; WhatsApp</span></li>
+                <li><Icon name="whatsapp" /><a href={brand.phoneHref}>{brand.phone}</a><span className="small">Phone &amp; WhatsApp</span></li>
                 <li><Icon name="mail" /><a href={`mailto:${brand.email}`}>{brand.email}</a></li>
                 <li><Icon name="pin" /><a href={brand.maps} target="_blank" rel="noopener noreferrer">{brand.address}</a></li>
               </ul>
@@ -120,8 +120,8 @@ export default function Contact() {
             <p className="small form-note field-wide">{contact.note}</p>
             {err && <p className="form-err field-wide" role="alert">{err}</p>}
             <div className="form-actions field-wide">
-              <button type="submit" className="btn btn-clay">send on whatsapp</button>
-              <button type="button" className="btn btn-ghost" onClick={() => send('email')}>send by email</button>
+              <button type="submit" className="btn btn-clay">Send on WhatsApp</button>
+              <button type="button" className="btn btn-ghost" onClick={() => send('email')}>Send by email</button>
             </div>
           </form>
         </div>
@@ -134,7 +134,7 @@ export default function Contact() {
           </a>
           <nav className="footer-nav" aria-label="Footer">
             {nav.map((n) => <a key={n.id} href={`#${n.id}`}>{n.label}</a>)}
-            <a href="#contact">contact</a>
+            <a href="#contact">Contact</a>
           </nav>
           <div className="footer-social">
             {brand.socials.map((s) => (

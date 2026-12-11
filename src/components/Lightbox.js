@@ -71,10 +71,10 @@ export default function Lightbox({ items, start = 0, onClose, label = 'Photo vie
         </picture>
       </figure>
       <div className="lb-bar">
-        {n > 1 && <button type="button" className="lb-btn" onClick={() => move(-1)}>previous</button>}
+        {n > 1 && <button type="button" className="lb-btn" onClick={() => move(-1)}>Previous</button>}
         {n > 1 && <span className="lb-count" aria-live="polite">{i + 1} / {n}</span>}
-        {n > 1 && <button type="button" className="lb-btn" onClick={() => move(1)}>next</button>}
-        <button type="button" className="lb-btn lb-close" ref={closeBtn} onClick={onClose}>close</button>
+        {n > 1 && <button type="button" className="lb-btn" onClick={() => move(1)}>Next</button>}
+        <button type="button" className="lb-btn lb-close" ref={closeBtn} onClick={onClose}>Close</button>
       </div>
     </div>,
     document.body

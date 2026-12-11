@@ -48,7 +48,7 @@ export default function Header() {
             </a>
           ))}
         </nav>
-        <a className="btn btn-clay header-cta" href="#contact" data-topic="Stay">book now</a>
+        <a className="btn btn-clay header-cta" href="#contact" data-topic="Stay">Book now</a>
         <button
           type="button"
           className="menu-toggle"
@@ -65,7 +65,7 @@ export default function Header() {
           {nav.map((n) => (
             <a key={n.id} href={`#${n.id}`} onClick={close}>{n.label}</a>
           ))}
-          <a href="#contact" data-topic="Stay" className="btn btn-clay" onClick={close}>book now</a>
+          <a href="#contact" data-topic="Stay" className="btn btn-clay" onClick={close}>Book now</a>
         </nav>
       </div>
     </header>
